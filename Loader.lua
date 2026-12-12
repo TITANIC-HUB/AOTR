@@ -58,4 +58,4 @@
 
 
 
-loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/7a3efa5bafe65a43b3cb9572d6f76d5efde621c91a6af03030e6d206185427ca/download"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Hemantrjpt/NovaUI/main/freekey.lua"))()
